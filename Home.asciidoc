@@ -11,17 +11,17 @@
 ## 🛠 1. 기술 스택 (Tech Stack)
 
 프로젝트의 안정성과 개발 생산성을 높이기 위해 최신 모던 웹 기술 스택을 도입했습니다.
-
-| 분류 | 채택 기술 | 목적 및 특징 |
-| --- | --- | --- |
-| **Core** | React 19, TypeScript | 컴포넌트 기반 UI 구성 및 강력한 정적 타입 추론을 통한 런타임 에러 방지 |
-| **Build Tool** | Vite | 기존 Webpack 대비 압도적으로 빠른 HMR(Hot Module Replacement) 및 빌드 속도 제공 |
-| **Styling** | Tailwind CSS (v4) | 별도의 CSS 파일 없이 유틸리티 클래스만으로 직관적이고 빠른 반응형 디자인 구현 |
-| **State Management** | Zustand | Redux 대비 보일러플레이트가 적고 직관적인 훅(Hook) 기반의 전역 상태 관리 |
-| **Network** | Axios | 인터셉터를 활용한 통합 에러 처리 및 백엔드(FastAPI) REST API 통신 |
-| **Markdown** | React Markdown, Remark GFM | 변환된 마크다운 결과물을 웹 브라우저에서 실시간 렌더링 및 GitHub 스타일 표/텍스트 지원 |
-| **Code Quality** | ESLint, Prettier, Husky | 일관된 코드 컨벤션 유지 및 커밋 전 자동 포맷팅 강제 (lint-staged 연동) |
-
+[options="header"]
+|===
+| 분류 | 채택 기술 | 목적 및 특징
+| Core | React 19, TypeScript | 컴포넌트 기반 UI 구성 및 강력한 정적 타입 추론을 통한 런타임 에러 방지
+| Build Tool | Vite | 기존 Webpack 대비 압도적으로 빠른 HMR(Hot Module Replacement) 및 빌드 속도 제공
+| Styling | Tailwind CSS (v4) | 별도의 CSS 파일 없이 유틸리티 클래스만으로 직관적이고 빠른 반응형 디자인 구현
+| State Management | Zustand | Redux 대비 보일러플레이트가 적고 직관적인 훅(Hook) 기반의 전역 상태 관리
+| Network | Axios | 인터셉터를 활용한 통합 에러 처리 및 백엔드(FastAPI) REST API 통신
+| Markdown | React Markdown, Remark GFM | 변환된 마크다운 결과물을 웹 브라우저에서 실시간 렌더링 및 GitHub 스타일 표/텍스트 지원
+| Code Quality | ESLint, Prettier, Husky | 일관된 코드 컨벤션 유지 및 커밋 전 자동 포맷팅 강제 (lint-staged 연동)
+|===
 ---
 
 ## 📂 2. 주요 디렉토리 구조 (Architecture)
